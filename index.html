@@ -217,7 +217,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.panels{grid-template-columns:1fr}}
 
 /* PROJECTS */
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .proj{border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;display:grid;grid-template-rows:auto 1fr;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
 .proj:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
 .proj-head{padding:18px 20px;border-bottom:1px solid var(--line);background:var(--surface-2);font:500 12.5px/1.6 var(--f-mono);color:var(--muted)}
@@ -226,6 +226,11 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .proj-body h3{font-size:21px}
 .proj-body p{margin:0;color:var(--muted);font-size:15px}
 .badge{justify-self:start;font:600 11.5px/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px dashed var(--accent);color:var(--accent)}
+.badge.live{border:1px solid var(--good);color:var(--good)}
+.feat-img{background:var(--bg);border-left:1px solid var(--line);padding:14px;display:grid;align-content:center;min-width:0}
+.feat-img img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.feat-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.proj a.more{color:var(--accent);font:600 13px/1 var(--f-mono);text-decoration:none}
 .proj ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)}
 .proj li{display:flex;gap:8px}.proj li::before{content:"→";color:var(--accent);font-family:var(--f-mono)}
 @media (max-width:900px){.projects{grid-template-columns:1fr}}
@@ -280,7 +285,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .bubble.ai b{color:var(--accent)}
 .typing{display:inline-flex;gap:3px}.typing i{width:5px;height:5px;border-radius:50%;background:var(--accent);animation:bob 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes bob{50%{transform:translateY(-4px);opacity:.5}}
-@media (max-width:900px){.erp{grid-template-columns:1fr}.erp-ui{border-left:0;border-top:1px solid var(--line)}}
+@media (max-width:900px){.erp{grid-template-columns:1fr}.erp-ui,.feat-img{border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:520px){.erp-ui{grid-template-columns:1fr}.erp-side{display:none}}
 
 /* EXPERIENCE */
@@ -554,26 +559,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="projects">
       <article class="erp rv">
         <div class="erp-copy">
-          <span class="badge">Featured · In progress</span>
-          <h3>AI ERP for small businesses</h3>
-          <p>An all-in-one system for orders, inventory, invoicing and customers, built for small teams that can't afford enterprise software. An AI assistant answers questions and handles routine tasks across the whole system.</p>
+          <span class="badge live">Featured · Live</span>
+          <h3>Databricks e-commerce lakehouse</h3>
+          <p>A medallion lakehouse (bronze → silver → gold) on 250K+ real e-commerce records that finds which sellers miss delivery promises and how much it costs in customer ratings.</p>
           <ul style="margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)">
-            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Orders, stock and invoices in one database</li>
-            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Agent creates orders from plain-text messages</li>
-            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Low-stock alerts and reorder forecasts</li>
+            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Incremental ingestion with Auto Loader: 12 new files in 47 s</li>
+            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>25 data quality rules with a quarantine table, 21 checks per run</li>
+            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Orchestrated job deployed as code with Asset Bundles</li>
+            <li style="display:flex;gap:8px"><span style="color:var(--accent);font-family:var(--f-mono)">→</span>Finding: late deliveries cut reviews from 4.30 to 2.48 stars</li>
           </ul>
-          <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">LLM agents</span><span class="tag">React</span></div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Auto Loader</span><span class="tag">SQL</span></div>
+          <div class="feat-links"><a class="btn sm primary" href="https://github.com/ani2215/olist-lakehouse" target="_blank" rel="noopener">View on GitHub ↗</a></div>
         </div>
-        <div class="erp-ui" aria-label="Animated preview of the AI ERP assistant">
-          <div class="erp-side"><span class="on">▤ Dashboard</span><span>◫ Orders</span><span>▦ Inventory</span><span>▧ Invoices</span><span>◎ Customers</span></div>
-          <div class="erp-main">
-            <div class="erp-cards">
-              <div><small>Open orders</small><b id="erpOrders">24</b></div>
-              <div class="lowstock"><small>Low stock</small><b id="erpLow">3</b></div>
-              <div><small>Unpaid</small><b>$8.4K</b></div>
-            </div>
-            <div class="erp-chat" id="erpChat"></div>
-          </div>
+        <div class="feat-img">
+          <a href="https://github.com/ani2215/olist-lakehouse" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/ani2215/olist-lakehouse/main/dashboard.png" alt="Olist seller and revenue dashboard built on the lakehouse gold tables" loading="lazy"></a>
+        </div>
+      </article>
+      <article class="proj rv">
+        <div class="proj-head"><span class="file">erp/</span> orders · inventory · agent</div>
+        <div class="proj-body">
+          <span class="badge">In progress</span>
+          <h3>AI ERP for small businesses</h3>
+          <p>An all-in-one system for orders, inventory and invoicing, with an AI assistant that creates orders from plain-text messages.</p>
+          <ul><li>Orders, stock and invoices in one database</li><li>Agent creates orders from messages</li><li>Low-stock alerts and reorder forecasts</li></ul>
+          <div class="tags" style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">LLM agents</span></div>
         </div>
       </article>
       <article class="proj rv">
@@ -1031,6 +1040,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   /* ---------- ERP assistant chat ---------- */
   const chat=document.getElementById('erpChat');
+  if(chat){
   const convo=[
     ['u','Which products will run out this week?'],
     ['ai','<b>3 items</b> drop below safety stock by Friday. Oat protein (12 left) is the most urgent. Want me to draft purchase orders?'],
@@ -1053,6 +1063,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   }
   if(reduce){ chat.innerHTML=convo.map(([w,t])=>`<div class="bubble ${w}">${t}</div>`).join(''); }
   else playChat();
+  }
 
   /* re-render charts on theme change so gradient colors follow */
   const mq=window.matchMedia('(prefers-color-scheme: dark)');
