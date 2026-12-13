@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Data professional building databases, automated workflows, dashboards, prediction models and AI agents.">
+<meta name="description" content="Aniketh — Data Engineer with 5+ years building ETL pipelines, cloud data platforms (AWS, Databricks, Snowflake), automation and BI that cut costs and speed up business decisions.">
 <meta name="theme-color" content="#000000">
-<title>Aniketh Data Portfolio</title>
+<title>Aniketh | Data Engineer Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -108,7 +108,8 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 @keyframes rowin{from{opacity:0;transform:translateY(6px)}}
 .meta{margin-top:10px;font-size:12px;color:var(--faint)}
 
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.status{width:auto;font-size:12px;line-height:1.4}}
 
 /* TICKER */
 .ticker{border-block:1px solid var(--line);background:var(--surface);overflow:hidden;padding-block:14px}
@@ -282,60 +283,6 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 @media (max-width:900px){.erp{grid-template-columns:1fr}.erp-ui{border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:520px){.erp-ui{grid-template-columns:1fr}.erp-side{display:none}}
 
-/* HOBBIES */
-.hobbies{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.hob{border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;display:grid;grid-template-rows:150px auto;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
-.hob:hover{transform:translateY(-6px) rotate(-.4deg);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
-.hob .stage{position:relative;overflow:hidden;background:var(--surface-2);border-bottom:1px solid var(--line)}
-.hob .txt{padding:18px 20px;display:grid;gap:6px}
-.hob h3{font-size:19px}
-.hob p{margin:0;color:var(--muted);font-size:14.5px}
-@media (max-width:980px){.hobbies{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.hobbies{grid-template-columns:1fr}}
-/* frontend: mini browser assembling */
-.browser{position:absolute;inset:18px 22px;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
-.browser .bb{height:16px;border-bottom:1px solid var(--line);display:flex;gap:4px;align-items:center;padding-left:7px}
-.browser .bb i{width:5px;height:5px;border-radius:50%;background:var(--line)}
-.browser .blk{position:absolute;border-radius:4px;animation:build 4s cubic-bezier(.2,.7,.2,1) infinite}
-.blk.b1{left:8%;top:26%;width:50%;height:12%;background:var(--accent)}
-.blk.b2{left:8%;top:44%;width:34%;height:7%;background:var(--line);animation-delay:.2s}
-.blk.b3{left:8%;top:58%;width:22%;height:12%;background:var(--d2);border-radius:20px;animation-delay:.4s}
-.blk.b4{right:8%;top:26%;width:28%;height:52%;background:color-mix(in srgb,var(--d3) 55%,var(--surface-2));animation-delay:.6s}
-@keyframes build{0%{transform:translateY(14px);opacity:0}12%,80%{transform:none;opacity:1}100%{opacity:0}}
-.browser .cursor{position:absolute;width:10px;height:14px;left:60%;top:60%;clip-path:polygon(0 0,0 100%,30% 72%,55% 100%,70% 92%,45% 64%,85% 64%);background:var(--fg);animation:cur 4s ease-in-out infinite}
-@keyframes cur{0%,100%{left:70%;top:80%}30%{left:20%;top:30%}55%{left:30%;top:62%}75%{left:80%;top:40%}}
-/* gaming: generic gamepad */
-.pad{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:150px;height:84px;animation:rumble 3s infinite}
-.pad svg{width:100%;height:100%;overflow:visible}
-.pad .body{fill:var(--bg);stroke:var(--line);stroke-width:2}
-.pad .btn-a{fill:var(--good);animation:press 1.2s infinite}
-.pad .btn-b{fill:var(--bad);animation:press 1.2s .3s infinite}
-.pad .btn-x{fill:var(--d2);animation:press 1.2s .6s infinite}
-.pad .btn-y{fill:var(--warn);animation:press 1.2s .9s infinite}
-.pad .stick{fill:var(--surface-2);stroke:var(--faint);stroke-width:1.5}
-.pad .nub{fill:var(--faint);animation:stick 2.4s ease-in-out infinite}
-@keyframes press{0%,70%,100%{opacity:1}20%{opacity:.35}}
-@keyframes stick{25%{transform:translate(3px,-2px)}50%{transform:translate(-3px,1px)}75%{transform:translate(1px,3px)}}
-@keyframes rumble{0%,88%,100%{transform:translate(-50%,-50%)}90%{transform:translate(-51%,-50%)}92%{transform:translate(-49%,-51%)}94%{transform:translate(-51%,-49%)}}
-.score{position:absolute;right:12px;top:10px;font:700 12px/1 var(--f-mono);color:var(--accent)}
-/* anime: speed lines + sparkles */
-.speed{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,transparent 0deg 7deg,color-mix(in srgb,var(--fg) 9%,transparent) 7deg 8deg);animation:spin 18s linear infinite;-webkit-mask-image:radial-gradient(circle,transparent 18%,#000 60%);mask-image:radial-gradient(circle,transparent 18%,#000 60%)}
-@keyframes spin{to{transform:rotate(360deg) scale(1.4)}}
-.burst{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:800 30px/1 var(--f-display);color:var(--accent);letter-spacing:.04em;animation:pop 2.4s cubic-bezier(.2,1.6,.4,1) infinite;text-shadow:3px 3px 0 var(--d3)}
-@keyframes pop{0%{transform:translate(-50%,-50%) scale(.6) rotate(-8deg)}25%,80%{transform:translate(-50%,-50%) scale(1) rotate(-4deg)}100%{transform:translate(-50%,-50%) scale(.6) rotate(-8deg)}}
-.sparkle{position:absolute;width:12px;height:12px;background:var(--fg);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 1.8s infinite}
-@keyframes twinkle{0%,100%{transform:scale(0);opacity:0}50%{transform:scale(1);opacity:1}}
-/* movies: film strip + play */
-.film{position:absolute;left:0;top:50%;height:74px;margin-top:-37px;width:200%;display:flex;gap:8px;padding:12px 0;background:var(--bg);border-block:1px solid var(--line);animation:reel 6s linear infinite}
-.film::before,.film::after{content:"";position:absolute;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 16px)}
-.film::before{top:3px}.film::after{bottom:3px}
-.film span{flex:none;width:64px;border-radius:4px;background:linear-gradient(135deg,color-mix(in srgb,var(--d3) 50%,var(--surface-2)),color-mix(in srgb,var(--d2) 40%,var(--surface-2)))}
-.film span:nth-child(3n){background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 50%,var(--surface-2)),var(--surface-2))}
-@keyframes reel{to{transform:translateX(-50%)}}
-.play{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 0 0 0 var(--glow);animation:ring 1.8s infinite}
-.play::after{content:"";width:0;height:0;border-left:14px solid #1a1205;border-block:9px solid transparent;margin-left:4px}
-@keyframes ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 50%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
-
 /* EXPERIENCE */
 .timeline{display:grid;gap:0;border-left:1px solid var(--line);margin-left:6px}
 .job{display:grid;grid-template-columns:220px 1fr;gap:28px;padding:0 0 44px 32px;position:relative}
@@ -350,6 +297,25 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .job ul{margin:0;padding-left:18px;color:var(--muted);display:grid;gap:6px;font-size:15.5px}
 .job li::marker{color:var(--faint)}
 @media (max-width:700px){.job{grid-template-columns:1fr;gap:8px}}
+
+/* BUSINESS IMPACT */
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.res{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:22px;display:grid;gap:8px;align-content:start;transition:border-color .3s,transform .3s}
+.res:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));transform:translateY(-4px)}
+.res .big{font:800 34px/1 var(--f-display);color:var(--accent);letter-spacing:-.02em}
+.res h3{font-size:17px;line-height:1.3}
+.res p{margin:0;color:var(--muted);font-size:14.5px}
+.res .src{font:500 11.5px/1.3 var(--f-mono);color:var(--faint);text-transform:uppercase;letter-spacing:.06em}
+@media (max-width:900px){.results{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.results{grid-template-columns:1fr}}
+.job .sum{margin:0 0 14px;color:var(--fg);font-size:15.5px;max-width:70ch}
+.job h4{margin:18px 0 8px;font:600 12px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.job h4:first-of-type{margin-top:4px}
+.job ul b{color:var(--fg);font-weight:600}
+.job .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.wins{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.win{font:600 12px/1 var(--f-mono);padding:7px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));color:var(--accent)}
+.when small{display:block;margin-top:4px}
 
 /* SKILLS */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -394,13 +360,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Aniketh</a>
     <div class="navlinks">
+      <a href="#results">Impact</a>
       <a href="#work">What I do</a>
       <a href="#agentic">Agentic AI</a>
       <a href="#dashboards">Dashboards</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#hobbies">Off the clock</a>
     </div>
     <a class="btn sm primary" href="#contact">Get in touch</a>
   </div>
@@ -409,12 +375,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="status"><span class="pulse"></span>Open to Data Analyst · BI · Data Engineer roles</span>
+      <span class="status"><span class="pulse"></span>Open to Data Engineer · Analytics Engineer · BI roles</span>
       <h1>I build the data systems teams <span class="hl">run on.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C 50 4, 120 4, 198 12"/></svg></span></h1>
-      <p class="hero-lede">Data professional with <b>5.5 years</b> turning raw, messy data into <b>reliable databases</b>, <b>automated workflows</b>, <b>live dashboards</b>, <b>prediction models</b> and <b>AI agents</b> that people actually make decisions with.</p>
+      <p class="hero-lede">Data Engineer with <b>5.5 years</b> building <b>ETL pipelines</b> and <b>cloud data platforms</b> on AWS, Databricks and Snowflake. I turn messy operational data into <b>reliable systems</b> that <b>cut manual work by 45%</b>, speed up reporting and give leaders numbers they can act on.</p>
       <div class="cta">
-        <a class="btn primary" href="#dashboards">See dashboards ↓</a>
-        <a class="btn" href="#projects">View projects</a>
+        <a class="btn primary" href="#experience">See my experience ↓</a>
+        <a class="btn" href="#results">Business impact</a>
         <a class="btn" href="https://github.com/ani2215" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
@@ -444,8 +410,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="impact rv">
       <div class="stat"><div class="num"><span data-count="5.5" data-dec="1">5.5</span><small>yrs</small></div><div class="lbl">Building data pipelines, models and BI</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 26 L15 22 L30 23 L45 17 L60 15 L75 9 L100 3 L100 28 L0 28Z"/><path d="M0 26 L15 22 L30 23 L45 17 L60 15 L75 9 L100 3"/></svg></div>
       <div class="stat"><div class="num"><span data-count="45">45</span><small>%</small></div><div class="lbl">Less manual work after automating reporting</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 3 L20 5 L40 8 L55 16 L70 21 L100 24 L100 28 L0 28Z"/><path d="M0 3 L20 5 L40 8 L55 16 L70 21 L100 24"/></svg></div>
-      <div class="stat"><div class="num"><span data-count="1">1</span><small>M+</small></div><div class="lbl">Records per pipeline across finance, vendor and customer data</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 24 L20 20 L35 21 L50 14 L65 12 L80 7 L100 4 L100 28 L0 28Z"/><path d="M0 24 L20 20 L35 21 L50 14 L65 12 L80 7 L100 4"/></svg></div>
-      <div class="stat"><div class="num"><span data-count="3">3</span><small>roles</small></div><div class="lbl">Data Engineer → Data Analyst → Operations Research Analyst</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 24 L33 24 L33 15 L66 15 L66 5 L100 5 L100 28 L0 28Z"/><path d="M0 24 L33 24 L33 15 L66 15 L66 5 L100 5"/></svg></div>
+      <div class="stat"><div class="num"><span data-count="1">1</span><small>M+</small></div><div class="lbl">Records processed across finance, logistics, vendor and customer data</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 24 L20 20 L35 21 L50 14 L65 12 L80 7 L100 4 L100 28 L0 28Z"/><path d="M0 24 L20 20 L35 21 L50 14 L65 12 L80 7 L100 4"/></svg></div>
+      <div class="stat"><div class="num"><span data-count="50">50</span><small>%</small></div><div class="lbl">Fewer ETL errors after adding monitoring and validation</div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"><path class="ar" d="M0 4 L20 6 L40 10 L55 15 L70 20 L100 23 L100 28 L0 28Z"/><path d="M0 4 L20 6 L40 10 L55 15 L70 20 L100 23"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section id="results" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Business impact</span>
+      <h2>Data work measured in business results.</h2>
+      <p>I start from the business problem, not the tool. Every system below saved time, cut cost or changed a decision.</p>
+    </div>
+    <div class="results">
+      <div class="res rv"><span class="src">Verde Nutra · ERP</span><div class="big">First</div><h3>Led the company's first ERP data integration</h3><p>Brought ERP system data into the data platform so operations and finance report from one consistent source.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Automation</span><div class="big">−45%</div><h3>Manual workload removed</h3><p>Automated data workflows and recurring reporting with Python and SQL pipelines.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Reliability</span><div class="big">−50%</div><h3>ETL errors, with reports 40% faster</h3><p>Added pipeline monitoring, data validation and performance tuning.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Decisions</span><div class="big">+30%</div><h3>Faster operational decision-making</h3><p>Real-time Tableau and Power BI dashboards for inventory, fulfillment and production.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Customers</span><div class="big">+10%</div><h3>Customer retention, +8% checkout conversion</h3><p>Cohort and funnel analysis on 700K+ users, turned into product changes with the product team.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Uptime</span><div class="big">−35%</div><h3>Data downtime on critical dashboards</h3><p>Automated monitoring, anomaly detection and alerting for pipelines serving 500K+ customers.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Performance</span><div class="big">+25%</div><h3>Faster ETL pipelines</h3><p>Optimized ETL processes together with the engineering team.</p></div>
+      <div class="res rv"><span class="src">Verde Nutra · Time</span><div class="big">20+ hrs</div><h3>Saved every week for ops and leadership</h3><p>Recurring reports automated end to end.</p></div>
+      <div class="res rv"><span class="src">Crypton · Cloud migration</span><div class="big">100%</div><h3>Data integrity through a cloud migration</h3><p>Legacy systems moved to Snowflake, Azure and GCP ahead of the target timeline and at lower cost.</p></div>
     </div>
   </div>
 </section>
@@ -454,7 +441,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">What I do</span>
-      <h2>Three things organizations rely on me for.</h2>
+      <h2>What organizations hire me to do.</h2>
       <p>Most data problems are one of these. I've done all three in production.</p>
     </div>
     <div class="pillars">
@@ -470,7 +457,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
         <h3>Databases &amp; pipelines</h3>
         <p>I design data models and build ETL pipelines that move millions of records reliably, with quality checks so teams can trust what they query.</p>
-        <div class="tags"><span class="tag">SQL</span><span class="tag">AWS</span><span class="tag">Redshift</span><span class="tag">Databricks</span><span class="tag">Oracle</span></div>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">AWS</span><span class="tag">Databricks</span><span class="tag">Snowflake</span><span class="tag">Redshift</span></div>
       </article>
       <article class="pillar rv">
         <div class="viz" aria-hidden="true">
@@ -628,54 +615,90 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="eyebrow">Experience</span>
       <h2>Where the work happened.</h2>
+      <p>5.5 years across data engineering, data infrastructure and business analytics.</p>
     </div>
     <div class="timeline">
       <div class="job rv">
-        <div class="when"><b>Verde Nutra USA</b>Apr 2026 – Present</div>
+        <div class="when"><b>Verde Nutra USA</b>Apr 2026 – Present<small>St. Petersburg, FL · On-site</small></div>
         <div>
           <h3>Operations Research Analyst</h3>
-          <div class="role">Data &amp; Business Operations</div>
+          <div class="role">Data &amp; Business Operations · Data Engineering</div>
+          <p class="sum">Own the data infrastructure for a growing nutraceutical manufacturer: pipelines, data lake, data quality and the dashboards and models leadership runs the business on.</p>
+          <div class="wins"><span class="win">−45% manual work</span><span class="win">−50% ETL errors</span><span class="win">−40% report time</span><span class="win">1M+ records</span></div>
+          <h4>Data engineering</h4>
           <ul>
-            <li>Build predictive models and forecasting algorithms from ERP, equipment and inventory data.</li>
-            <li>Develop simulation models and dashboards to find bottlenecks and improve utilization.</li>
-            <li>Design BI dashboards and executive reports used across operations, QA and strategy teams.</li>
+            <li>Engineered and maintain <b>ETL pipelines on AWS and Databricks</b> that process financial, logistics, vendor and customer data at <b>million-record scale</b>.</li>
+            <li>Designed a <b>data lake and metadata framework</b> that standardized reporting across operations, finance and product teams.</li>
+            <li>Automated data ingestion and transformation workflows with <b>Python and SQL</b>, cutting manual workload by <b>45%</b>.</li>
+            <li>Reduced ETL errors by <b>50%</b> and report generation time by <b>40%</b> by adding pipeline monitoring, data validation and performance tuning.</li>
           </ul>
+          <h4>Analytics &amp; business outcomes</h4>
+          <ul>
+            <li>Deliver <b>Tableau and Power BI</b> dashboards that leadership relies on for inventory, fulfillment and production decisions.</li>
+            <li>Build <b>predictive and forecasting models</b> from ERP, equipment and inventory data to plan production and stock.</li>
+            <li>Develop simulation models and dashboards to find bottlenecks and improve equipment utilization.</li>
+          </ul>
+          <div class="stack"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">AWS</span><span class="tag">Databricks</span><span class="tag">ETL</span><span class="tag">Data Lakes</span><span class="tag">Tableau</span><span class="tag">Power BI</span></div>
         </div>
       </div>
       <div class="job rv">
-        <div class="when"><b>Verde Nutra USA</b>Feb 2023 – Mar 2026</div>
+        <div class="when"><b>Verde Nutra USA</b>Feb 2023 – Mar 2026<small>Business &amp; Product Operations</small></div>
         <div>
           <h3>Data Analyst</h3>
-          <div class="role">Analytics &amp; Data Infrastructure</div>
+          <div class="role">Data Infrastructure · Automation · Product Analytics</div>
+          <p class="sum">Joined early, when there were no established data systems, and helped build them from the ground up alongside the data engineering team.</p>
+          <div class="wins"><span class="win">First ERP integration</span><span class="win">−35% data downtime</span><span class="win">+25% pipeline speed</span><span class="win">20+ hrs/week saved</span></div>
+          <h4>Building the data foundation</h4>
           <ul>
-            <li>Built ETL pipelines on AWS and Oracle processing financial, vendor and customer data at million-record scale.</li>
-            <li>Automated recurring reporting with Python and SQL, cutting manual workload by 45%.</li>
-            <li>Helped design data lake and metadata frameworks; built Tableau and Power BI dashboards.</li>
+            <li>Led the organization's <b>first integration of ERP system data</b> into its data platform, giving operations and finance one consistent source for reporting.</li>
+            <li>Worked with the data engineering team to <b>design and build databases and data pipelines</b> for revenue, inventory and customer data.</li>
+            <li>Built <b>SQL and Python data quality and validation checks</b> for revenue, inventory and customer metrics.</li>
+            <li>Replaced manual, spreadsheet-based data entry and reporting with <b>repeatable automated pipelines</b>.</li>
           </ul>
+          <h4>Reliability &amp; monitoring</h4>
+          <ul>
+            <li>Built <b>automated monitoring</b> for data pipelines serving <b>500K+ global customers</b>.</li>
+            <li>Implemented anomaly detection and alerting that cut data downtime by <b>35%</b> across business-critical dashboards.</li>
+            <li>Optimized ETL processes with the engineering team, improving pipeline performance by <b>25%</b>.</li>
+          </ul>
+          <h4>Business &amp; product impact</h4>
+          <ul>
+            <li>Built Python and SQL pipelines feeding operational dashboards for order fulfillment, refunds, supplier performance and SLAs across the US, Europe and Asia.</li>
+            <li>Automated recurring reporting, saving <b>20+ hours per week</b> for operations and leadership.</li>
+            <li>Analyzed behavior data for <b>700K+ active users</b> with cohort and funnel analysis, improving retention by <b>10%</b>.</li>
+            <li>Partnered with product managers on data-driven feature launches that raised checkout conversion by <b>8%</b>, for e-commerce operations generating <b>$3M+</b> in annual sales.</li>
+          </ul>
+          <div class="stack"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">ERP Integration</span><span class="tag">Data Quality</span><span class="tag">Database Design</span><span class="tag">Tableau</span><span class="tag">Power BI</span></div>
         </div>
       </div>
       <div class="job edu rv">
-        <div class="when"><b>Stevens Institute of Technology</b>Graduated 2024</div>
+        <div class="when"><b>Stevens Institute of Technology</b>Jan 2022 – Dec 2023<small>Hoboken, NJ</small></div>
         <div>
           <h3>M.S. Computer Science</h3>
-          <div class="role">Hoboken, NJ</div>
+          <div class="role">Machine Learning · Data Systems</div>
         </div>
       </div>
       <div class="job rv">
-        <div class="when"><b>Crypton Techno Software</b>Mar 2020 – Jan 2022</div>
+        <div class="when"><b>Crypton Techno Software</b>Mar 2020 – Jan 2022<small>Pune, India</small></div>
         <div>
           <h3>Data Engineer II</h3>
-          <div class="role">Data Engineering</div>
+          <div class="role">Cloud Migration · Data Engineering</div>
+          <p class="sum">Member of the cloud migration team that moved legacy systems to modern cloud data platforms.</p>
+          <div class="wins"><span class="win">100% data integrity</span><span class="win">Ahead of schedule</span><span class="win">Lower project cost</span></div>
           <ul>
-            <li>Built and maintained data pipelines and database workflows.</li>
+            <li>Migrated legacy systems to <b>Snowflake, Azure and GCP</b>, building SQL and Python pipelines with <b>100% data integrity</b> across batch and streaming workloads.</li>
+            <li>Designed and developed <b>new cloud databases</b> that delivered faster, more reliable data and kept data consistent across the organization.</li>
+            <li>Helped the team finish the migration <b>ahead of its target timeline and under budget</b>.</li>
+            <li>Optimized existing ETL pipelines for speed and reliability through testing, validation and Agile sprint delivery.</li>
+            <li>Built and maintained pipeline monitoring in Tableau and Power BI for throughput, data quality and system health, reducing unplanned downtime.</li>
           </ul>
+          <div class="stack"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Snowflake</span><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">ETL</span><span class="tag">Data Migration</span></div>
         </div>
       </div>
       <div class="job edu rv">
-        <div class="when"><b>JNTU, India</b>Graduated 2021</div>
+        <div class="when"><b>Siddhartha Institute of Engineering &amp; Technology</b>2017 – 2021<small>India</small></div>
         <div>
           <h3>B.Tech Computer Science &amp; Engineering</h3>
-          <div class="role">Jawaharlal Nehru Technological University</div>
         </div>
       </div>
     </div>
@@ -689,50 +712,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <h2>Toolkit.</h2>
     </div>
     <div class="skills">
-      <div class="sk rv"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">SAS Base</span></div></div>
-      <div class="sk rv"><h3>Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">Amazon QuickSight</span></div></div>
-      <div class="sk rv"><h3>Data Engineering</h3><div class="tags"><span class="tag">AWS Redshift</span><span class="tag">S3</span><span class="tag">Lambda</span><span class="tag">Glue</span><span class="tag">Snowflake</span><span class="tag">Apache Kafka</span><span class="tag">Spark</span><span class="tag">Hadoop</span><span class="tag">Airflow</span><span class="tag">ETL pipelines</span></div></div>
-      <div class="sk rv"><h3>AI / ML</h3><div class="tags"><span class="tag">LangChain</span><span class="tag">LLMOps</span><span class="tag">Generative AI</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">NLP (NER, OCR)</span><span class="tag">Pandas</span><span class="tag">NumPy</span></div></div>
-      <div class="sk rv"><h3>Cloud & DevOps</h3><div class="tags"><span class="tag">AWS S3</span><span class="tag">EMR</span><span class="tag">Step Functions</span><span class="tag">GCP BigQuery</span><span class="tag">Vertex AI</span><span class="tag">Databricks</span></div></div>
-      <div class="sk rv"><h3>Databases & Frameworks</h3><div class="tags"><span class="tag">NoSQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span><span class="tag">Oracle</span><span class="tag">PL/SQL</span><span class="tag">PySpark</span></div></div>
-      <div class="sk rv full"><h3>Other tools</h3><div class="tags"><span class="tag">Excel</span><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">dbt</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="hobbies" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow">Off the clock</span>
-      <h2>What I do for fun.</h2>
-    </div>
-    <div class="hobbies">
-      <article class="hob rv">
-        <div class="stage" aria-hidden="true"><div class="browser"><div class="bb"><i></i><i></i><i></i></div><span class="blk b1"></span><span class="blk b2"></span><span class="blk b3"></span><span class="blk b4"></span><span class="cursor"></span></div></div>
-        <div class="txt"><h3>Building websites</h3><p>Frontend side projects, like this site. I like making data look good.</p></div>
-      </article>
-      <article class="hob rv">
-        <div class="stage" aria-hidden="true"><span class="score" id="score">SCORE 000000</span>
-          <div class="pad"><svg viewBox="0 0 150 84">
-            <path class="body" d="M30 10 H120 C140 10 148 30 148 52 C148 74 136 82 124 78 C112 74 104 60 92 60 H58 C46 60 38 74 26 78 C14 82 2 74 2 52 C2 30 10 10 30 10Z"/>
-            <circle class="stick" cx="42" cy="32" r="10"/><circle class="nub" cx="42" cy="32" r="5"/>
-            <circle class="stick" cx="92" cy="48" r="9"/><circle class="nub" cx="92" cy="48" r="4.5" style="animation-delay:-1.2s"/>
-            <circle class="btn-y" cx="112" cy="22" r="5"/><circle class="btn-x" cx="102" cy="32" r="5"/><circle class="btn-b" cx="122" cy="32" r="5"/><circle class="btn-a" cx="112" cy="42" r="5"/>
-            <rect x="52" y="45" width="16" height="7" rx="2" fill="var(--surface-2)" stroke="var(--faint)"/><path d="M54 48.5h12M60 45.5v6" stroke="var(--faint)" stroke-width="1.5"/>
-          </svg></div>
-        </div>
-        <div class="txt"><h3>Xbox</h3><p>Gaming is how I unwind. Strategy and story games are my favorites.</p></div>
-      </article>
-      <article class="hob rv">
-        <div class="stage" aria-hidden="true"><div class="speed"></div><span class="burst">!!</span>
-          <span class="sparkle" style="left:18%;top:22%"></span><span class="sparkle" style="left:78%;top:30%;animation-delay:.5s"></span><span class="sparkle" style="left:70%;top:74%;animation-delay:1s"></span><span class="sparkle" style="left:24%;top:70%;animation-delay:1.3s"></span>
-        </div>
-        <div class="txt"><h3>Anime</h3><p>Big fan of a good story arc. Always open to recommendations.</p></div>
-      </article>
-      <article class="hob rv">
-        <div class="stage" aria-hidden="true"><div class="film"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="play"></span></div>
-        <div class="txt"><h3>Movies</h3><p>From blockbusters to slow-burn thrillers. Weekends are for the big screen.</p></div>
-      </article>
+      <div class="sk rv"><h3>Data Engineering</h3><div class="tags"><span class="tag">ETL / ELT pipelines</span><span class="tag">Databricks</span><span class="tag">PySpark</span><span class="tag">Spark</span><span class="tag">Snowflake</span><span class="tag">Airflow</span><span class="tag">dbt</span><span class="tag">Apache Kafka</span><span class="tag">Data lakes</span><span class="tag">Data modeling</span></div></div>
+      <div class="sk rv"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PL/SQL</span><span class="tag">R</span></div></div>
+      <div class="sk rv"><h3>Cloud</h3><div class="tags"><span class="tag">AWS S3</span><span class="tag">Glue</span><span class="tag">Lambda</span><span class="tag">Redshift</span><span class="tag">EMR</span><span class="tag">Step Functions</span><span class="tag">GCP BigQuery</span><span class="tag">Azure</span></div></div>
+      <div class="sk rv"><h3>Databases</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Oracle</span><span class="tag">MongoDB</span><span class="tag">NoSQL</span><span class="tag">ERP data</span></div></div>
+      <div class="sk rv"><h3>Data Quality &amp; Ops</h3><div class="tags"><span class="tag">Validation frameworks</span><span class="tag">Monitoring &amp; alerting</span><span class="tag">Anomaly detection</span><span class="tag">Metadata management</span></div></div>
+      <div class="sk rv"><h3>BI &amp; Analytics</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Amazon QuickSight</span><span class="tag">Excel</span><span class="tag">Cohort &amp; funnel analysis</span></div></div>
+      <div class="sk rv full"><h3>AI / ML &amp; Tools</h3><div class="tags"><span class="tag">scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">LangChain</span><span class="tag">LLM agents</span><span class="tag">NLP</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Git</span><span class="tag">Postman</span></div></div>
     </div>
   </div>
 </section>
@@ -742,8 +728,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="contact rv">
       <div>
         <span class="eyebrow">Contact</span>
-        <h2 style="margin-top:16px">Have data that needs work?</h2>
-        <p>I'm looking for Data Analyst, BI and Data Engineering roles. The fastest way to reach me is email.</p>
+        <h2 style="margin-top:16px">Let's build your data platform.</h2>
+        <p>I'm looking for Data Engineer, Analytics Engineer and BI roles. Based in St. Petersburg, FL and open to remote, hybrid or on-site. The fastest way to reach me is email.</p>
       </div>
       <div class="links">
         <div class="linkrow"><span>Email</span><span class="val" id="email">anikethnallani2@gmail.com</span><button class="copy" id="copyBtn" type="button">Copy</button></div>
@@ -771,10 +757,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     ['kw','ORDER BY '],['fn','impact'],['kw',' DESC'],['',';']
   ];
   const rows = [
-    ['Data pipelines','AWS · SQL · Oracle','1M+ rows'],
-    ['Automation','Python · Alteryx','−45% manual'],
+    ['Data pipelines','AWS · Databricks · SQL','1M+ rows'],
+    ['Automation','Python · SQL','−45% manual'],
     ['Dashboards','Power BI · Tableau','exec-ready'],
-    ['Prediction','Regression · R','forecasts']
+    ['Data quality','Monitoring · Validation','−50% ETL errors']
   ];
   const qEl = $('#q'), res = $('#result'), tb = $('#rows');
   function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -1067,10 +1053,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   }
   if(reduce){ chat.innerHTML=convo.map(([w,t])=>`<div class="bubble ${w}">${t}</div>`).join(''); }
   else playChat();
-
-  /* ---------- Arcade score ---------- */
-  const sc=document.getElementById('score'); let pts=0;
-  if(!reduce) setInterval(()=>{ pts+=Math.floor(Math.random()*900)+100; if(pts>999999) pts=0; sc.textContent='SCORE '+String(pts).padStart(6,'0'); },400);
 
   /* re-render charts on theme change so gradient colors follow */
   const mq=window.matchMedia('(prefers-color-scheme: dark)');
